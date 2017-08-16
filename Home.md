@@ -4,6 +4,7 @@
 
 * [Moby project](https://github.com/moby/moby)
 * [Docker Hub](https://hub.docker.com/)
+* [DOCKER 101: INTRODUCTION TO DOCKER WEBINAR RECAP](https://blog.docker.com/2017/08/docker-101-introduction-docker-webinar-recap/)
 * [Docker :: Limit a container's resources](https://docs.docker.com/engine/admin/resource_constraints/)
 * [Dockerfile reference](https://docs.docker.com/engine/reference/builder/)
 * [Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)

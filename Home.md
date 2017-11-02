@@ -1,6 +1,7 @@
 # Workshop
 
 * [Docker with Java](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Java)
+* [Docker with Maven](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Maven)
 
 # List of resource
 

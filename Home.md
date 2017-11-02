@@ -1,3 +1,7 @@
+# Workshop
+
+* [Docker with Java](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Java)
+
 # List of resource
 
 ## Resources at 2017/0815-16

@@ -3,6 +3,9 @@
 * [Docker with Java](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Java)
 * [Docker with Maven](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Maven)
 
+# Tips
+* [Go to directory of Docker volume on MacOS](https://github.com/up1/course-introduction-docker/wiki/Docker-Volume)
+
 # List of resource
 
 ## Resources at 2017/0815-16

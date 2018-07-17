@@ -14,6 +14,7 @@
 * [Docker with .Net Core 2.0](https://docs.docker.com/engine/examples/dotnetcore/)
 * [Deploy on Swarm](https://docs.docker.com/engine/swarm/stack-deploy/)
 * [Deploy in docker-compose v3+](https://docs.docker.com/compose/compose-file/#deploy)
+* [Deploy with docker-compose to Swarm](https://codefresh.io/docker-tutorial/deploy-docker-compose-v3-swarm-mode-cluster/)
 
 ## Resources at 2017/08/15-16
 

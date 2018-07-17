@@ -16,6 +16,7 @@
 * [For Windows :: Create .dockerignore](https://stackoverflow.com/questions/5004633/how-to-manually-create-a-file-with-a-dot-prefix-in-windows-for-example-htacce)
 * [Docker with .Net Core 2.0](https://docs.docker.com/engine/examples/dotnetcore/)
 * [Deploy on Swarm](https://docs.docker.com/engine/swarm/stack-deploy/)
+* [Deploy in docker-compose v3+](https://docs.docker.com/compose/compose-file/#deploy)
 
 ## Resources at 2017/08/15-16
 

@@ -3,9 +3,6 @@
 * [Docker with Java](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Java)
 * [Docker with Maven](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Maven)
 
-# Tips
-* [Go to directory of Docker volume on MacOS](https://github.com/up1/course-introduction-docker/wiki/Docker-Volume)
-
 # List of resource
 
 ## Resources at 2018/08/16-17
@@ -29,6 +26,9 @@
 * [Docker Networking](https://blog.docker.com/2016/12/understanding-docker-networking-drivers-use-cases/)
 * [แก้ไขปัญหาเรื่อง JVM กิน memory เยอะเกินเหตุ !](http://www.somkiat.cc/docker-memory-issue-with-jvm/)
 * https://kubernetes.io/
+
+# Tips
+* [Go to directory of Docker volume on MacOS](https://github.com/up1/course-introduction-docker/wiki/Docker-Volume)
 
 ## Tools
 * [Play with Docker(PWD)](https://github.com/play-with-docker/play-with-docker)

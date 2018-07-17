@@ -35,4 +35,9 @@
 ## Tools
 * [Play with Docker(PWD)](https://github.com/play-with-docker/play-with-docker)
 
+## Performance testing tools
+* https://github.com/wg/wrk
+* https://jmeter.apache.org/
+* https://locust.io/
+
 

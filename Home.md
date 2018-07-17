@@ -8,7 +8,16 @@
 
 # List of resource
 
-## Resources at 2017/0815-16
+## Resources at 2018/08/16-17
+* [https://12factor.net/](https://12factor.net/)
+* [Sematic versioning](https://semver.org/)
+* [For Windows :: Client.Timeout exceeded while awaiting headers](https://github.com/docker/for-win/issues/1534
+)
+* [For Windows :: Create .dockerignore](https://stackoverflow.com/questions/5004633/how-to-manually-create-a-file-with-a-dot-prefix-in-windows-for-example-htacce)
+* [Docker with .Net Core 2.0](https://docs.docker.com/engine/examples/dotnetcore/)
+* [Deploy on Swarm](https://docs.docker.com/engine/swarm/stack-deploy/)
+
+## Resources at 2017/08/15-16
 
 * [Moby project](https://github.com/moby/moby)
 * [Docker Hub](https://hub.docker.com/)

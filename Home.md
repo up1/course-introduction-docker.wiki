@@ -8,6 +8,7 @@
 ## Docker security
 * [OWASP Docker Top 10](https://owasp.org/www-project-docker-top-10/)
 * [Docker Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html)
+* [Docker scan](https://docs.docker.com/engine/scan/)
 
 ## Resources at 2018/08/16-17
 * [https://12factor.net/](https://12factor.net/)

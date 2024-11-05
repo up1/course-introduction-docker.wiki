@@ -1,9 +1,11 @@
 # Workshop
-
 * [Docker with Java](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Java)
 * [Docker with Maven](https://github.com/up1/course-introduction-docker/wiki/Docker-with-Maven)
 
 # List of resource
+
+## Docker Images
+* [How to Build Smaller Container Images: Docker Multi-Stage Builds](https://labs.iximiuz.com/tutorials/docker-multi-stage-builds)
 
 ## Docker security
 * [OWASP Docker Top 10](https://owasp.org/www-project-docker-top-10/)
